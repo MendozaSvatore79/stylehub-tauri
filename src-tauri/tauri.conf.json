@@ -1,6 +1,6 @@
 {
   "$schema": "../node_modules/@tauri-apps/cli/config.schema.json",
-  "productName": "StyleHub Desktop V0.1.0",
+  "productName": "StyleHub Desktop",
   "version": "0.1.0",
   "identifier": "com.synovasystems.stylehub.desktop",
   "build": {

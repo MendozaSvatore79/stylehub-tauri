@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { useRouter } from "next/navigation";
 import { useAuth } from "@clerk/react";
 import { useEffect, useState } from "react";
 import { Loader2 } from "lucide-react";
@@ -30,6 +31,7 @@ const TEXTOS = {
 } as const;
 
 export default function EntrarPage() {
+  const router = useRouter();
   const { isLoaded, isSignedIn } = useAuth();
   const { language } = useLanguage();
   const copy = TEXTOS[language];
@@ -39,9 +41,9 @@ export default function EntrarPage() {
 
   useEffect(() => {
     if (!isLoaded || isSignedIn) return;
-    const timer = window.setTimeout(() => window.location.replace("/iniciar-sesion"), ESPERA_SESION_MS);
+    const timer = window.setTimeout(() => router.replace("/iniciar-sesion"), ESPERA_SESION_MS);
     return () => window.clearTimeout(timer);
-  }, [isLoaded, isSignedIn]);
+  }, [isLoaded, isSignedIn, router]);
 
   useEffect(() => {
     if (!isLoaded || !isSignedIn) return;
@@ -51,7 +53,7 @@ export default function EntrarPage() {
       .then((resultado) => {
         if (!vigente) return;
         if (resultado.tipo === "destino") {
-          window.location.replace(resultado.destino);
+          router.replace(resultado.destino);
           return;
         }
         setFallo(resultado.tipo === "espera" ? "limite" : "temporal");
@@ -66,7 +68,7 @@ export default function EntrarPage() {
     return () => {
       vigente = false;
     };
-  }, [isLoaded, isSignedIn, intento]);
+  }, [isLoaded, isSignedIn, intento, router]);
 
   useEffect(() => {
     if (espera <= 0) return;

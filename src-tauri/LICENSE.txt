@@ -1,0 +1,54 @@
+﻿ACUERDO DE LICENCIA DE USUARIO FINAL (EULA) Y TÉRMINOS DE USO
+========================================================================
+
+Nombre del software: StyleHub Desktop
+Desarrollador / Titular: Synova Systems
+Sitio web / Contacto: admin@stylehub.synovasystems.com
+Última actualización: Diciembre de 2026
+
+LEA ESTE ACUERDO DETENIDAMENTE ANTES DE INSTALAR O UTILIZAR ESTE SOFTWARE.
+Al hacer clic en "Acepto", instalar, copiar o utilizar este programa, usted
+acepta quedar vinculado por los términos de este Acuerdo de Licencia de
+Usuario Final (en adelante, el "Acuerdo"). Si no está de acuerdo con estos
+términos, no instale ni utilice el software.
+
+1. CONCESIÓN DE LICENCIA
+El Titular le otorga una licencia limitada, no exclusiva, intransferible y
+revocable para instalar y ejecutar una copia en Windows compatible conforme
+a su cuenta o plan contratado.
+
+2. CONEXIÓN A INTERNET Y SERVICIOS EXTERNOS
+Esta aplicación funciona como cliente conectado a APIs externas para
+autenticación, sincronización y operaciones. Requiere conexión activa.
+
+3. RESTRICCIONES DE USO
+Prohibida la ingeniería inversa, descompilación, modificación no
+autorizada, sublicenciamiento, compartición indebida de credenciales o uso
+ilícito/abusivo contra los servidores.
+
+4. PROPIEDAD INTELECTUAL
+El software, marcas, diseño y código pertenecen al Titular o sus
+licenciantes.
+
+5. ACTUALIZACIONES Y CAMBIOS
+Pueden publicarse actualizaciones periódicas o necesarias para mantener
+compatibilidad con el backend.
+
+6. PRIVACIDAD Y TRATAMIENTO DE DATOS
+Sujeto al Aviso de Privacidad vigente de Synova Systems. El usuario es
+responsable de sus credenciales.
+
+7. EXCLUSIÓN DE GARANTÍAS
+Se entrega "TAL CUAL" y "SEGÚN DISPONIBILIDAD".
+
+8. LIMITACIÓN DE RESPONSABILIDAD
+En la máxima medida permitida por la ley, el Titular no responde por daños
+indirectos, pérdida de datos o interrupciones.
+
+9. TERMINACIÓN
+El incumplimiento habilita la revocación de la licencia y obliga a
+desinstalar la aplicación.
+
+10. LEGISLACIÓN APLICABLE
+Leyes aplicables en Coatzacoalcos, Veracruz, México, sin perjuicio de
+normas imperativas de protección al consumidor.

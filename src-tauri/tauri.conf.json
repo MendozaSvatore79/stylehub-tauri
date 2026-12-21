@@ -1,0 +1,72 @@
+{
+  "$schema": "../node_modules/@tauri-apps/cli/config.schema.json",
+  "productName": "StyleHub Desktop",
+  "version": "0.1.0",
+  "identifier": "com.synovasystems.stylehub.desktop",
+  "build": {
+    "frontendDist": "../out",
+    "devUrl": "http://localhost:3000",
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "StyleHub Desktop",
+        "width": 1280,
+        "height": 800,
+        "minWidth": 1024,
+        "minHeight": 680,
+        "resizable": true,
+        "fullscreen": false
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "createUpdaterArtifacts": true,
+    "publisher": "Synova Systems",
+    "shortDescription": "Cliente de escritorio para StyleHub",
+    "copyright": "Copyright (c) 2026 Synova Systems",
+    "licenseFile": "LICENSE.txt",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "windows": {
+      "webviewInstallMode": {
+        "type": "offlineInstaller",
+        "silent": true
+      },
+      "bundleVCRuntime": true,
+      "nsis": {
+        "installMode": "both",
+        "languages": ["Spanish", "English"],
+        "displayLanguageSelector": true,
+        "startMenuFolder": "StyleHub Desktop",
+        "installerIcon": "icons/icon.ico",
+        "uninstallerIcon": "icons/icon.ico",
+        "headerImage": "icons/nsis-header.bmp",
+        "sidebarImage": "icons/nsis-sidebar.bmp"
+      }
+    }
+  },
+  "plugins": {
+    "updater": {
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDNGNjdFMzZCRDVDQzgwM0EKUldRNmdNelZhK05uUDFJRk5CbTJ4VjUxTlVVcEFhZlZhMjgrTlUvWFV5cHFGK1BKSGd0UVM2dmEK",
+      "endpoints": [
+        "https://github.com/MendozaSvatore79/stylefi-next-js/releases/latest/download/latest.json"
+      ],
+      "windows": {
+        "installMode": "passive"
+      }
+    }
+  }
+}

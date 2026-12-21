@@ -1,18 +1,13 @@
 "use client";
 
-import { SignUp } from "@clerk/react";
+import { useRouter } from "next/navigation";
+import { useEffect } from "react";
 
-import MarcoAcceso from "@/components/marco-acceso";
-
+/** En StyleHub Desktop el registro se inicia desde la misma pantalla de acceso (navegador externo). */
 export default function RegistroCliente() {
-  return (
-    <MarcoAcceso>
-      <SignUp
-        routing="hash"
-        signInUrl="/iniciar-sesion"
-        forceRedirectUrl="/entrar"
-        signInForceRedirectUrl="/entrar"
-      />
-    </MarcoAcceso>
-  );
+  const router = useRouter();
+  useEffect(() => {
+    router.replace("/iniciar-sesion");
+  }, [router]);
+  return <main className="min-h-screen w-full bg-[#f7f5f0]" />;
 }

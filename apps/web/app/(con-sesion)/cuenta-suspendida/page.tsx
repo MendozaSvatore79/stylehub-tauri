@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useClerk } from "@clerk/react";
+import { useClerk } from "@/lib/desktop-auth";
 import Link from "next/link";
 import { useEffect } from "react";
 import { ShieldAlert } from "lucide-react";

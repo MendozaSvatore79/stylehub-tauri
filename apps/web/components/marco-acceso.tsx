@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useAuth, useClerk } from "@clerk/react";
+import { useAuth, useClerk } from "@/lib/desktop-auth";
 import { useEffect, type ReactNode } from "react";
 
 import { SelectorIdioma } from "@/components/ui/estado-interfaz";

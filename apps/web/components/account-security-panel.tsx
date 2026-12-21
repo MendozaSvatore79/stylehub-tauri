@@ -1,6 +1,6 @@
 "use client";
 
-import { useClerk } from "@clerk/react";
+import { useClerk } from "@/lib/desktop-auth";
 import { useEffect, useState, type FormEvent } from "react";
 import { KeyRound, ShieldAlert } from "lucide-react";
 

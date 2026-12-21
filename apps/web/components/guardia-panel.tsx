@@ -1,6 +1,6 @@
 "use client";
 
-import { useAuth } from "@clerk/react";
+import { useAuth } from "@/lib/desktop-auth";
 import { useRouter } from "next/navigation";
 import { useEffect, useState, type ReactNode } from "react";
 

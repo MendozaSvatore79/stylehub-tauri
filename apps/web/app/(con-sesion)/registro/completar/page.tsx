@@ -1,23 +1,22 @@
 "use client";
 
-import { useAuth, useUser } from "@clerk/react";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 
 import { api } from "@/lib/api";
+import { useAuth } from "@/lib/desktop-auth";
 
 import CompletarRegistro from "./completar-registro";
 
 /** Quien entró con Clerk y aún no tiene cuenta en StyleFi elige cliente o negocio y completa sus datos. */
 export default function CompletarRegistroPage() {
-  const { isLoaded: authLoaded, isSignedIn } = useAuth();
-  const { isLoaded: userLoaded, user } = useUser();
+  const { isLoaded, isSignedIn } = useAuth();
   const router = useRouter();
   const [listo, setListo] = useState(false);
 
   useEffect(() => {
-    if (!authLoaded || !userLoaded) return;
-    if (!isSignedIn || !user) {
+    if (!isLoaded) return;
+    if (!isSignedIn) {
       router.replace("/iniciar-sesion");
       return;
     }
@@ -44,21 +43,11 @@ export default function CompletarRegistroPage() {
     return () => {
       activo = false;
     };
-  }, [authLoaded, userLoaded, isSignedIn, user, router]);
+  }, [isLoaded, isSignedIn, router]);
 
-  if (!listo || !user) {
+  if (!listo) {
     return <div className="min-h-screen bg-[#f7f5f0]" />;
   }
 
-  const principal = user.emailAddresses.find((e) => e.id === user.primaryEmailAddressId);
-  const correoVerificado =
-    principal?.verification?.status === "verified" ? principal.emailAddress.trim().toLowerCase() : null;
-
-  return (
-    <CompletarRegistro
-      correo={correoVerificado}
-      nombre={user.firstName ?? ""}
-      apellido={user.lastName ?? ""}
-    />
-  );
+  return <CompletarRegistro correo={null} nombre="" apellido="" />;
 }

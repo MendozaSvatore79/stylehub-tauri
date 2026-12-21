@@ -59,6 +59,11 @@
     }
   },
   "plugins": {
+    "deep-link": {
+      "desktop": {
+        "schemes": ["stylehub-desktop"]
+      }
+    },
     "updater": {
       "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDNGNjdFMzZCRDVDQzgwM0EKUldRNmdNelZhK05uUDFJRk5CbTJ4VjUxTlVVcEFhZlZhMjgrTlUvWFV5cHFGK1BKSGd0UVM2dmEK",
       "endpoints": [

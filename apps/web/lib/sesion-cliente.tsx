@@ -1,6 +1,6 @@
 "use client";
 
-import { useAuth, useClerk, useUser } from "@clerk/react";
+import { useAuth, useClerk, useUser } from "@/lib/desktop-auth";
 import { type ReactNode, useCallback, useEffect, useMemo, useState } from "react";
 
 import { api } from "@/lib/api";

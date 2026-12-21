@@ -5,6 +5,8 @@
  * con el token de sesión de Clerk en Authorization. Las rutas se siguen escribiendo con /api para que las pantallas
  * no cambien. Sin NEXT_PUBLIC_API_URL no hay a quién llamar (next.config.ts lo exige al compilar).
  */
+import { obtenerTokenDesktop } from "@/lib/desktop-auth";
+
 const BASE = process.env.NEXT_PUBLIC_API_URL?.replace(/\/+$/, "") || null;
 const solicitudesEnCurso = new Map<string, Promise<Response>>();
 const RUTAS_DE_SESION = new Set(["/api/entrar", "/api/sesion"]);
@@ -30,10 +32,12 @@ export function marcarPaginaConClerk() {
 }
 
 /**
- * Token de sesión de Clerk. Las pantallas piden sus datos al montarse, a veces antes de que Clerk termine de
- * cargar en el navegador: se espera a que cargue (hasta 10 s) para no mandar la petición sin token.
+ * Token de sesión en StyleHub Desktop: usa el token firmado (`dsk_...`) recibido vía deep link
+ * desde el navegador del sistema.
  */
 async function tokenDeClerk(): Promise<string | null> {
+  const desktopToken = obtenerTokenDesktop();
+  if (desktopToken) return desktopToken;
   let clerk = (globalThis as { Clerk?: ClerkGlobal }).Clerk;
   if (!paginaConClerk && !clerk) return null;
   const fin = Date.now() + ESPERA_CLERK_MS;

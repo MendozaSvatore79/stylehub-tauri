@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useClerk } from "@clerk/react";
+import { useClerk } from "@/lib/desktop-auth";
 import { useId, useState } from "react";
 import { Building2, CheckCircle2, User } from "lucide-react";
 

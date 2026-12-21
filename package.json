@@ -12,6 +12,7 @@
     "dev": "npm run dev -w @stylefi/web",
     "build": "npm run build -w @stylefi/web && node -e \"const fs=require('node:fs');fs.rmSync('out',{recursive:true,force:true});fs.cpSync('apps/web/out','out',{recursive:true});\"",
     "start": "npm run start -w @stylefi/web",
+    "tauri": "tauri",
     "lint": "npm run lint -w @stylefi/web",
     "test": "npm test --workspaces --if-present",
     "db:arriba": "docker compose up -d --wait postgres",

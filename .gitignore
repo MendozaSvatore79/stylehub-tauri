@@ -45,3 +45,7 @@ next-env.d.ts
 
 # Archivos subidos: se guardan en la base (lib/storage.ts), nunca en public/
 /apps/web/public/uploads/
+
+# Tauri / Rust
+src-tauri/target/
+*.key

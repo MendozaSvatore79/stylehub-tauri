@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "StyleHub Desktop - Cliente de escritorio para Windows"
 authors = ["Synova Systems <admin@stylehub.synovasystems.com>"]
 license = "Proprietary"
-repository = ""
+repository = "https://github.com/MendozaSvatore79/stylehub-tauri"
 edition = "2024"
 rust-version = "1.92"
 

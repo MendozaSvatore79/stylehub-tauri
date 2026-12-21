@@ -1,6 +1,6 @@
 {
   "$schema": "../node_modules/@tauri-apps/cli/config.schema.json",
-  "productName": "StyleHub Desktop",
+  "productName": "StyleHub Desktop V0.1.0",
   "version": "0.1.0",
   "identifier": "com.synovasystems.stylehub.desktop",
   "build": {
@@ -62,7 +62,7 @@
     "updater": {
       "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDNGNjdFMzZCRDVDQzgwM0EKUldRNmdNelZhK05uUDFJRk5CbTJ4VjUxTlVVcEFhZlZhMjgrTlUvWFV5cHFGK1BKSGd0UVM2dmEK",
       "endpoints": [
-        "https://github.com/MendozaSvatore79/stylefi-next-js/releases/latest/download/latest.json"
+        "https://github.com/MendozaSvatore79/stylehub-tauri/releases/latest/download/latest.json"
       ],
       "windows": {
         "installMode": "passive"
